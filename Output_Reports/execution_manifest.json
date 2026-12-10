@@ -1,0 +1,1864 @@
+{
+  "metadata": {
+    "execution_environment": "Chrome headless shell with Selenium. Local targets mapped explicitly; external certificate validation was left enabled.",
+    "browser": "Chrome 159.0.8154.59 / Selenium 4.54.0",
+    "scope": "39 primary activities have recorded outputs. Local browser demonstrations and source snapshots are identified. Lab 02 manual exploration uses an automated equivalent; classifications and triage are assistant-proposed. The separate live hosted-browser observations are not Python executions.",
+    "primary_activities": 39,
+    "known_outcomes": "Lab 06 Task 03 deliberately fails; Lab 06 Exercise 03 fails its unchanged Google-title assertion on a local demonstration target; Lab 07 Task 02 preserves the strict phone-input filtering failure; Lab 02 checkout challenge has 3 Pass and 3 Needs specification, not three invented defects.",
+    "report_images": "Raw browser captures are unaltered. Report cards arrange real stdout, stderr, and clearly labeled result summaries for readability. Exact duplicate captures are shown once per activity."
+  },
+  "entries": [
+    {
+      "lab": "Lab-01",
+      "task": "Task-01",
+      "category": "Tasks",
+      "title": "Basic navigation",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Tasks/Task-01/task_01_basic_navigation.py",
+      "started_at_utc": "2026-12-09T12:10:49.328066+00:00",
+      "execution_mode": "Actual Selenium execution on local navigation practice pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html",
+          "final_title": "Lab Practice - Home"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.google.com",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/search.html"
+        },
+        {
+          "requested_url": "https://www.wikipedia.org",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 10.447,
+      "finished_at_utc": "2026-12-09T12:10:59.843114+00:00",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-01",
+      "task": "Task-02",
+      "category": "Tasks",
+      "title": "Page information",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Tasks/Task-02/task_02_page_information.py",
+      "started_at_utc": "2026-12-09T12:10:59.913194+00:00",
+      "execution_mode": "Actual Selenium execution on local navigation practice pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html",
+          "final_title": "Lab Practice - Python"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.python.org",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.427,
+      "finished_at_utc": "2026-12-09T12:11:00.415357+00:00",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-01",
+      "task": "Task-03",
+      "category": "Tasks",
+      "title": "Three websites",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Tasks/Task-03/task_03_three_websites.py",
+      "started_at_utc": "2026-12-09T12:11:00.482952+00:00",
+      "execution_mode": "Actual Selenium execution on local navigation practice pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-03_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-03_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_03_20261209_171100_553780.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html",
+          "final_title": "Lab Practice - Python"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://example.com",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+        },
+        {
+          "requested_url": "https://www.python.org",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+        },
+        {
+          "requested_url": "https://www.selenium.dev",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/selenium.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.432,
+      "finished_at_utc": "2026-12-09T12:11:00.984807+00:00",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_03_20261209_171100_553780.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/execution/tasks_task-03_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-01",
+      "task": "Task-04",
+      "category": "Tasks",
+      "title": "Browser history",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Tasks/Task-04/task_04_browser_history.py",
+      "started_at_utc": "2026-12-09T12:11:01.059654+00:00",
+      "execution_mode": "Actual Selenium execution on local navigation practice pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-04_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-04_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_04_20261209_171101_143602.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html",
+          "final_title": "Lab Practice - Python"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://example.com",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+        },
+        {
+          "requested_url": "https://www.python.org",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+        },
+        {
+          "requested_url": "https://www.selenium.dev",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/selenium.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.419,
+      "finished_at_utc": "2026-12-09T12:11:01.561563+00:00",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_04_20261209_171101_143602.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/execution/tasks_task-04_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-01",
+      "task": "Task-05",
+      "category": "Tasks",
+      "title": "Refresh verification",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Tasks/Task-05/task_05_refresh_verification.py",
+      "started_at_utc": "2026-12-09T12:11:01.627092+00:00",
+      "execution_mode": "Actual Selenium execution on local navigation practice pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-05_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-05_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_05_20261209_171101_708086.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html",
+          "final_title": "Lab Practice - Home"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://example.com",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.423,
+      "finished_at_utc": "2026-12-09T12:11:02.129402+00:00",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_05_20261209_171101_708086.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/execution/tasks_task-05_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-01",
+      "task": "Task-06",
+      "category": "Tasks",
+      "title": "Complete navigation",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Tasks/Task-06/task_06_complete_navigation.py",
+      "started_at_utc": "2026-12-09T12:11:02.193671+00:00",
+      "execution_mode": "Actual Selenium execution on local navigation practice pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-06_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/results/execution/tasks_task-06_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_06_20261209_171102_263846.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html",
+          "final_title": "Lab Practice - Python"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://example.com",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+        },
+        {
+          "requested_url": "https://www.python.org",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.433,
+      "finished_at_utc": "2026-12-09T12:11:02.695636+00:00",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/task_06_20261209_171102_263846.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-01/Output/screenshots/execution/tasks_task-06_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-02",
+      "task": "Task-01",
+      "category": "Tasks",
+      "title": "Environment setup",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Tasks/Task-01/task_01_environment_setup.py",
+      "started_at_utc": "2026-12-09T12:14:45.023306+00:00",
+      "execution_mode": "Actual Selenium execution on local SauceDemo snapshot; demonstration roll number DEMO",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/task_01_products_20261209_171445_125047.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:40107/inventory.html",
+          "final_title": "Swag Labs"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical image captures are shown once per activity in this report; all original run files are retained in the project."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.saucedemo.com/",
+          "executed_url": "http://127.0.0.1:40107/"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 1.489,
+      "finished_at_utc": "2026-12-09T12:14:46.610908+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-01_local_demo/execution.json",
+      "original_stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-01_local_demo/console.txt",
+      "result_summary_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/summaries/task_01_environment.txt",
+      "overview_excerpt": "Local snapshot: problem_user reached Products and an actual screenshot was saved; demonstration roll number DEMO.",
+      "result_files": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/LAB02_DEMO/task_01_environment_20261209_171445_125047.json"
+      ],
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/task_01_products_20261209_171445_125047.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-02",
+      "task": "Task-02",
+      "category": "Tasks",
+      "title": "Exploratory Bug Hunting - automated equivalent on local snapshot",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/ExecutionSupport/Task-02/automated_exploration.py",
+      "started_at_utc": "2026-12-09T12:16:07.080435+00:00",
+      "execution_mode": "Automated equivalent of manual exploration on local SauceDemo snapshot; original interactive Task 2 not executed",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_task-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_task-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_03_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_12_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_01_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_05_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_08_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_10_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_11_20261209T121607_188938Z.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:35565/inventory.html",
+          "final_title": "Swag Labs"
+        },
+        {
+          "number": 2,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:35565/inventory.html",
+          "final_title": "Swag Labs"
+        },
+        {
+          "number": 3,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:35565/inventory.html",
+          "final_title": "Swag Labs"
+        },
+        {
+          "number": 4,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:35565/inventory.html",
+          "final_title": "Swag Labs"
+        },
+        {
+          "number": 5,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:35565/inventory.html",
+          "final_title": "Swag Labs"
+        },
+        {
+          "number": 6,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:35565/inventory.html",
+          "final_title": "Swag Labs"
+        },
+        {
+          "number": 7,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:35565/checkout-step-one.html",
+          "final_title": "Swag Labs"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Logical Task 2 entry is an automated equivalent; executed_program identifies the supplementary probe. Original interactive Task 2 was not executed.",
+        "Identical image captures are shown once per activity in this report; all original run files are retained in the project."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.saucedemo.com/",
+          "executed_url": "http://127.0.0.1:35565/"
+        },
+        {
+          "requested_url": "https://www.saucedemo.com/",
+          "executed_url": "http://127.0.0.1:35565/"
+        },
+        {
+          "requested_url": "https://www.saucedemo.com/",
+          "executed_url": "http://127.0.0.1:35565/"
+        },
+        {
+          "requested_url": "https://www.saucedemo.com/",
+          "executed_url": "http://127.0.0.1:35565/"
+        },
+        {
+          "requested_url": "https://www.saucedemo.com/",
+          "executed_url": "http://127.0.0.1:35565/"
+        },
+        {
+          "requested_url": "https://www.saucedemo.com/",
+          "executed_url": "http://127.0.0.1:35565/"
+        },
+        {
+          "requested_url": "https://www.saucedemo.com/",
+          "executed_url": "http://127.0.0.1:35565/"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 29.445,
+      "finished_at_utc": "2026-12-09T12:16:36.619652+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_task-02_local_demo/execution.json",
+      "original_stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_task-02_local_demo/stdout.txt",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_task-02_local_demo/console.txt",
+      "actual_category": "ExecutionSupport",
+      "original_task_script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Tasks/Task-02/task_02_exploratory_bug_hunting.py",
+      "executed_program": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/ExecutionSupport/Task-02/automated_exploration.py",
+      "result_summary_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/summaries/task_02_observations.txt",
+      "overview_excerpt": "12 actual raw observations. Three-session median login times: standard_user 0.080 s; performance_glitch_user 5.098 s. Images, sorting, add/remove, wrong details and last-name behavior were observed; successful controls were retained.",
+      "result_files": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/raw_observations_local_demo_20261209T121607_188938Z.csv",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/exploration_details_local_demo_20261209T121607_188938Z.json"
+      ],
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_03_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_12_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_01_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_02_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_01_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_03_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_04_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_05_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_02_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_06_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_04_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_05_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_06_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_07_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_08_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_09_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_10_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/exploration_OBS_11_20261209T121607_188938Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_task-02_local_demo/browser_07_final.png"
+      ],
+      "display_execution_label": "AUTOMATED LOCAL SNAPSHOT RUN - equivalent of the manual activity"
+    },
+    {
+      "lab": "Lab-02",
+      "task": "Task-03",
+      "category": "Tasks",
+      "title": "Classify defects",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Tasks/Task-03/task_03_classify_defects.py",
+      "started_at_utc": "2026-12-09T12:17:44.425927+00:00",
+      "execution_mode": "Actual reporting-script execution using recorded local-snapshot observations and assistant-proposed classifications",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-03_proposed/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-03_proposed/stderr.txt",
+      "screenshots": [],
+      "browser_sessions": [],
+      "notes": [],
+      "navigation": [],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.006,
+      "finished_at_utc": "2026-12-09T12:17:44.524758+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-03_proposed/execution.json",
+      "original_stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-03_proposed/stdout.txt",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-03_proposed/console.txt",
+      "result_summary_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/summaries/task_03_classifications.txt",
+      "overview_excerpt": "Actual CSV workflow: 12 observations classified using assistant-proposed severity/priority judgments; 9 report candidates, including sorting duplicates.",
+      "result_files": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/classified_defects_20261209_171744_521491.csv",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/provenance/proposed_classifications.json",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/provenance/task_03_classify_defects_stdin.txt"
+      ],
+      "all_captured_screenshots": [],
+      "display_execution_label": "PROPOSED CLASSIFICATION - generated from recorded local observations"
+    },
+    {
+      "lab": "Lab-02",
+      "task": "Task-04",
+      "category": "Tasks",
+      "title": "Formal defect reports",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Tasks/Task-04/task_04_formal_defect_reports.py",
+      "started_at_utc": "2026-12-09T12:17:44.628832+00:00",
+      "execution_mode": "Actual report-generation execution from observed local-snapshot evidence; severity and priority are assistant-proposed",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-04_proposed/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-04_proposed/stderr.txt",
+      "screenshots": [],
+      "browser_sessions": [],
+      "notes": [],
+      "navigation": [],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.004,
+      "finished_at_utc": "2026-12-09T12:17:44.699135+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-04_proposed/execution.json",
+      "original_stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-04_proposed/stdout.txt",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/tasks_task-04_proposed/console.txt",
+      "result_summary_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/summaries/task_04_formal_reports.txt",
+      "overview_excerpt": "9 formal CSV/JSON reports were generated from actual local observations; lifecycle triage groups two sorting reports as duplicates, leaving 7 distinct proposed reports.",
+      "result_files": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/defect_reports_20261209_171744_696199.csv",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/defect_reports_20261209_171744_696199.json",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/provenance/task_04_formal_defect_reports_stdin.txt"
+      ],
+      "all_captured_screenshots": [],
+      "display_execution_label": "GENERATED REPORTS - proposed severity and priority; local observations"
+    },
+    {
+      "lab": "Lab-02",
+      "task": "Exercise-01",
+      "category": "Exercises",
+      "title": "Lifecycle simulation",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Exercises/Exercise-01/exercise_01_lifecycle_simulation.py",
+      "started_at_utc": "2026-12-09T12:17:44.809588+00:00",
+      "execution_mode": "Actual worksheet execution; assistant-proposed triage and explicitly simulated developer fix/retest; no peer review performed",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-01_simulation/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-01_simulation/stderr.txt",
+      "screenshots": [],
+      "browser_sessions": [],
+      "notes": [],
+      "navigation": [],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.005,
+      "finished_at_utc": "2026-12-09T12:17:44.913735+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-01_simulation/execution.json",
+      "original_stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-01_simulation/stdout.txt",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-01_simulation/console.txt",
+      "result_summary_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/summaries/exercise_01_lifecycle.txt",
+      "overview_excerpt": "Explicit simulation: proposed triage leaves 7 Open reports and 2 duplicates. Worksheet metrics: 9 submitted rows, 5 Major/Critical, 55.56%. One hypothetical Fixed/Retest/Closed cycle was recorded; no real fix or peer review occurred.",
+      "result_files": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/lifecycle_simulation_20261209_171744_911302.json",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/provenance/triage_provenance.json",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/provenance/exercise_01_lifecycle_simulation_stdin.txt"
+      ],
+      "all_captured_screenshots": [],
+      "display_execution_label": "LIFECYCLE SIMULATION - proposed triage; no real fix or retest"
+    },
+    {
+      "lab": "Lab-02",
+      "task": "Exercise-02",
+      "category": "Exercises",
+      "title": "Checkout challenge",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Exercises/Exercise-02/exercise_02_checkout_challenge.py",
+      "started_at_utc": "2026-12-09T12:19:29.319208+00:00",
+      "execution_mode": "Actual worksheet execution from six automated local-snapshot observations; no invented challenge defects",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-02_recorded_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-02_recorded_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_01_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_02_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_03_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_04_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_05_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_06_multiple_20261209T121853_481497Z.png"
+      ],
+      "browser_sessions": [],
+      "notes": [
+        "Browser screenshots and condition evidence came from the supplementary automated checkout probe; the original worksheet recorded those observations through assistant-supplied stdin.",
+        "Identical image captures are shown once per activity in this report; all original run files are retained in the project."
+      ],
+      "navigation": [],
+      "exit_code": 0,
+      "status": "Completed; 3 conditions need specification",
+      "duration_seconds": 0.01,
+      "finished_at_utc": "2026-12-09T12:19:29.413903+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-02_recorded_local_demo/execution.json",
+      "original_stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-02_recorded_local_demo/stdout.txt",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/exercises_exercise-02_recorded_local_demo/console.txt",
+      "support_metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/execution/executionsupport_exercise-02_corrected_local_demo/execution.json",
+      "support_browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:37515/checkout-complete.html",
+          "final_title": "Swag Labs"
+        }
+      ],
+      "result_summary_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/summaries/exercise_02_checkout_conditions.txt",
+      "overview_excerpt": "All 6 checkout conditions were actually exercised on the local snapshot: 3 Pass and 3 Needs specification. Totals and one-/two-item completion worked. No challenge defects were fabricated; the requested 3 defect reports remain a follow-up.",
+      "result_files": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/checkout_conditions_20261209_171929_412447.csv",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/checkout_probe_local_demo_20261209T121853_481497Z.json",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/provenance/checkout_worksheet_input_provenance.json",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/results/provenance/checkout_probe_correction.json"
+      ],
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_01_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_02_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_03_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_04_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_05_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_06_multiple_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/checkout_CHK_06_20261209T121853_481497Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-02/Output/screenshots/execution/executionsupport_exercise-02_corrected_local_demo/browser_01_final.png"
+      ],
+      "display_execution_label": "CHECKOUT WORKSHEET - actual local observations; 3 need specification"
+    },
+    {
+      "lab": "Lab-03",
+      "task": "Task-01",
+      "category": "Tasks",
+      "title": "Text input clear submit",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-01/task_01_text_input_clear_submit.py",
+      "started_at_utc": "2026-12-09T12:10:30.917862+00:00",
+      "execution_mode": "Actual Selenium execution on local demonstration targets",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/search.html",
+          "final_title": "Software Quality Engineering - Local Search Demo"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.google.com",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/search.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 3.406,
+      "finished_at_utc": "2026-12-09T12:10:34.424503+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-01_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-01_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-03",
+      "task": "Task-02",
+      "category": "Tasks",
+      "title": "Checkboxes radio buttons",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-02/task_02_checkboxes_radio_buttons.py",
+      "started_at_utc": "2026-12-09T12:10:34.541392+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_02_20261209T121034_615055Z.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:38403/automation-practice-form",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/automation-practice-form",
+          "executed_url": "http://127.0.0.1:38403/automation-practice-form"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.696,
+      "finished_at_utc": "2026-12-09T12:10:35.309093+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-02_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-02_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_02_20261209T121034_615055Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-03",
+      "task": "Task-03",
+      "category": "Tasks",
+      "title": "Registration form basics",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-03/task_03_registration_form_basics.py",
+      "started_at_utc": "2026-12-09T12:10:35.404074+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-03_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-03_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_03_20261209T121035_471685Z.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:38533/automation-practice-form",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/automation-practice-form",
+          "executed_url": "http://127.0.0.1:38533/automation-practice-form"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.683,
+      "finished_at_utc": "2026-12-09T12:10:36.153369+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-03_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-03_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_03_20261209T121035_471685Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/execution/tasks_task-03_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-03",
+      "task": "Task-04",
+      "category": "Tasks",
+      "title": "Checkbox state verification",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-04/task_04_checkbox_state_verification.py",
+      "started_at_utc": "2026-12-09T12:10:36.224702+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-04_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-04_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_04_20261209T121036_298655Z.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:39893/automation-practice-form",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/automation-practice-form",
+          "executed_url": "http://127.0.0.1:39893/automation-practice-form"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.714,
+      "finished_at_utc": "2026-12-09T12:10:37.010716+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-04_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-04_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_04_20261209T121036_298655Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/execution/tasks_task-04_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-03",
+      "task": "Task-05",
+      "category": "Tasks",
+      "title": "Radio button selection",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-05/task_05_radio_button_selection.py",
+      "started_at_utc": "2026-12-09T12:10:37.089597+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-05_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-05_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_05_20261209T121037_170185Z.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:35425/automation-practice-form",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/automation-practice-form",
+          "executed_url": "http://127.0.0.1:35425/automation-practice-form"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.696,
+      "finished_at_utc": "2026-12-09T12:10:37.864380+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-05_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-05_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_05_20261209T121037_170185Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/execution/tasks_task-05_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-03",
+      "task": "Task-06",
+      "category": "Tasks",
+      "title": "Dropdown selection",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Tasks/Task-06/task_06_dropdown_selection.py",
+      "started_at_utc": "2026-12-09T12:10:37.955805+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-06_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-06_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_06_20261209T121038_031448Z.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:44451/select-menu",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/select-menu",
+          "executed_url": "http://127.0.0.1:44451/select-menu"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 1.186,
+      "finished_at_utc": "2026-12-09T12:10:39.215621+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-06_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/results/execution/tasks_task-06_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/task_06_20261209T121038_031448Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-03/Output/screenshots/execution/tasks_task-06_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-04",
+      "task": "Task-01",
+      "category": "Tasks",
+      "title": "All alert types",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Tasks/Task-01/task_01_all_alert_types.py",
+      "started_at_utc": "2026-12-09T12:10:39.328181+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/task_01_20261209T121039_402503Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:43493/alerts",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/alerts",
+          "executed_url": "http://127.0.0.1:43493/alerts"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.669,
+      "finished_at_utc": "2026-12-09T12:10:40.070056+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-01_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-01_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/task_01_20261209T121039_402503Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-04",
+      "task": "Task-02",
+      "category": "Tasks",
+      "title": "Confirm result",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Tasks/Task-02/task_02_confirm_result.py",
+      "started_at_utc": "2026-12-09T12:10:40.140748+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/task_02_20261209T121040_206877Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:42849/alerts",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/alerts",
+          "executed_url": "http://127.0.0.1:42849/alerts"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.68,
+      "finished_at_utc": "2026-12-09T12:10:40.885627+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-02_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-02_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/task_02_20261209T121040_206877Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-04",
+      "task": "Task-03",
+      "category": "Tasks",
+      "title": "Prompt name verification",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Tasks/Task-03/task_03_prompt_name_verification.py",
+      "started_at_utc": "2026-12-09T12:10:40.973301+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-03_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-03_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/task_03_20261209T121041_060328Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/tasks_task-03_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:34065/alerts",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/alerts",
+          "executed_url": "http://127.0.0.1:34065/alerts"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.702,
+      "finished_at_utc": "2026-12-09T12:10:41.760355+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-03_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/tasks_task-03_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/task_03_20261209T121041_060328Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/tasks_task-03_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-04",
+      "task": "Exercise-01",
+      "category": "Exercises",
+      "title": "Simple alert",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Exercises/Exercise-01/exercise_01_simple_alert.py",
+      "started_at_utc": "2026-12-09T12:10:41.832519+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/exercises_exercise-01_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:43385/alerts",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/alerts",
+          "executed_url": "http://127.0.0.1:43385/alerts"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.674,
+      "finished_at_utc": "2026-12-09T12:10:42.585590+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-01_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-01_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/exercises_exercise-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-04",
+      "task": "Exercise-02",
+      "category": "Exercises",
+      "title": "Confirm dialog",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Exercises/Exercise-02/exercise_02_confirm_dialog.py",
+      "started_at_utc": "2026-12-09T12:10:42.703481+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/exercises_exercise-02_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:43145/alerts",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/alerts",
+          "executed_url": "http://127.0.0.1:43145/alerts"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.68,
+      "finished_at_utc": "2026-12-09T12:10:43.503191+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-02_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-02_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/exercises_exercise-02_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-04",
+      "task": "Exercise-03",
+      "category": "Exercises",
+      "title": "Prompt dialog",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Exercises/Exercise-03/exercise_03_prompt_dialog.py",
+      "started_at_utc": "2026-12-09T12:10:43.616402+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-03_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-03_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/exercises_exercise-03_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:44901/alerts",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/alerts",
+          "executed_url": "http://127.0.0.1:44901/alerts"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.687,
+      "finished_at_utc": "2026-12-09T12:10:44.377509+00:00",
+      "metadata_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-03_local_demo/execution.json",
+      "console_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/results/execution/exercises_exercise-03_local_demo/console.txt",
+      "assessment": "Completed actual Selenium execution on explicitly mapped local demonstration targets; not a live-site result.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-04/Output/screenshots/execution/exercises_exercise-03_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-05",
+      "task": "Task-01",
+      "category": "Tasks",
+      "title": "Interact with all three dynamic buttons",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Tasks/Task-01/task_01.py",
+      "started_at_utc": "2026-12-09T12:10:57.683850+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/tasks_task-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:40699/dynamic-properties",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "The browser executed the unchanged downloaded DemoQA client-side app from a local server. This is actual browser behavior on a source snapshot, not live-site execution."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/dynamic-properties",
+          "executed_url": "http://127.0.0.1:40699/dynamic-properties"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed - local source snapshot",
+      "duration_seconds": 5.686,
+      "finished_at_utc": "2026-12-09T12:11:03.447480+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/tasks_task-01_local_demo/execution.json",
+      "process_status": "Completed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-05",
+      "task": "Task-02",
+      "category": "Tasks",
+      "title": "Compare implicit and explicit DOM-presence lookup times",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Tasks/Task-02/task_02.py",
+      "started_at_utc": "2026-12-09T12:11:03.538294+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/tasks_task-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/tasks_task-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/tasks_task-02_local_demo/browser_02_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:34969/dynamic-properties",
+          "final_title": "demosite"
+        },
+        {
+          "number": 2,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:34969/dynamic-properties",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "The browser executed the unchanged downloaded DemoQA client-side app from a local server. This is actual browser behavior on a source snapshot, not live-site execution.",
+        "Observed lookup times were implicit 5.038068 seconds and explicit 5.142935 seconds in independent local browser sessions. These are local observations, not a universal speed comparison."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/dynamic-properties",
+          "executed_url": "http://127.0.0.1:34969/dynamic-properties"
+        },
+        {
+          "requested_url": "https://demoqa.com/dynamic-properties",
+          "executed_url": "http://127.0.0.1:34969/dynamic-properties"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed - local source snapshot",
+      "duration_seconds": 11.011,
+      "finished_at_utc": "2026-12-09T12:11:14.616171+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/tasks_task-02_local_demo/execution.json",
+      "process_status": "Completed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/tasks_task-02_local_demo/browser_02_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-05",
+      "task": "Exercise-01",
+      "category": "Exercises",
+      "title": "Implicit wait: locate the delayed-page button",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Exercises/Exercise-01/exercise_01_implicit_wait.py",
+      "started_at_utc": "2026-12-09T12:10:50.922052+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/exercises_exercise-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/exercises_exercise-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/exercises_exercise-01_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:46075/dynamic-properties",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "The browser executed the unchanged downloaded DemoQA client-side app from a local server. This is actual browser behavior on a source snapshot, not live-site execution."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/dynamic-properties",
+          "executed_url": "http://127.0.0.1:46075/dynamic-properties"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed - local source snapshot",
+      "duration_seconds": 0.713,
+      "finished_at_utc": "2026-12-09T12:10:51.793643+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/exercises_exercise-01_local_demo/execution.json",
+      "process_status": "Completed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/exercises_exercise-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-05",
+      "task": "Exercise-02",
+      "category": "Exercises",
+      "title": "Explicit wait: click the enabled button",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Exercises/Exercise-02/exercise_02_explicit_wait.py",
+      "started_at_utc": "2026-12-09T12:10:51.864678+00:00",
+      "execution_mode": "Actual Selenium execution on unchanged local DemoQA source snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/exercises_exercise-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/exercises_exercise-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/exercises_exercise-02_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:45219/dynamic-properties",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "The browser executed the unchanged downloaded DemoQA client-side app from a local server. This is actual browser behavior on a source snapshot, not live-site execution."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/dynamic-properties",
+          "executed_url": "http://127.0.0.1:45219/dynamic-properties"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed - local source snapshot",
+      "duration_seconds": 5.677,
+      "finished_at_utc": "2026-12-09T12:10:57.609151+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/results/execution/exercises_exercise-02_local_demo/execution.json",
+      "process_status": "Completed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-05/Output/screenshots/execution/exercises_exercise-02_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-06",
+      "task": "Task-01",
+      "category": "Tasks",
+      "title": "Capture three distinct local demonstration pages",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Tasks/Task-01/task_01.py",
+      "started_at_utc": "2026-12-09T12:10:55.112401+00:00",
+      "execution_mode": "Actual Selenium execution on generated local demonstration pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_01_wikipedia_20261209_171055_182941.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_02_python_20261209_171055_182941.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_03_selenium_20261209_171055_182941.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/selenium.html",
+          "final_title": "Lab Practice - Selenium"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Three distinct generated local pages were captured: Lab Practice - Home, Lab Practice - Python, and Lab Practice - Selenium. Original URL-based output filenames are retained; their content is visibly labeled local.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.wikipedia.org/",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+        },
+        {
+          "requested_url": "https://www.python.org/",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+        },
+        {
+          "requested_url": "https://www.selenium.dev/",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/selenium.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed - local demonstration",
+      "duration_seconds": 0.933,
+      "finished_at_utc": "2026-12-09T12:10:56.114922+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-01_local_demo/execution.json",
+      "process_status": "Completed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_01_wikipedia_20261209_171055_182941.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_02_python_20261209_171055_182941.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_01_03_selenium_20261209_171055_182941.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-06",
+      "task": "Task-02",
+      "category": "Tasks",
+      "title": "Capture the local demonstration header",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Tasks/Task-02/task_02.py",
+      "started_at_utc": "2026-12-09T12:10:56.180485+00:00",
+      "execution_mode": "Actual Selenium execution on generated local demonstration pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_02_python_header_20261209_171056_245945.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html",
+          "final_title": "Lab Practice - Python"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "The screenshot contains only header.main-header on the generated local Python practice page, with its LOCAL DEMONSTRATION label. It does not verify Python.org."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.python.org/",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed - local demonstration",
+      "duration_seconds": 0.438,
+      "finished_at_utc": "2026-12-09T12:10:56.682354+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-02_local_demo/execution.json",
+      "process_status": "Completed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_02_python_header_20261209_171056_245945.png"
+      ]
+    },
+    {
+      "lab": "Lab-06",
+      "task": "Task-03",
+      "category": "Tasks",
+      "title": "Timestamped evidence for intentional unittest failures and errors",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Tasks/Task-03/task_03.py",
+      "started_at_utc": "2026-12-09T12:05:14.384651+00:00",
+      "execution_mode": "Actual Selenium execution on the script's native local data-page demo; no URL substitution",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-03_initial/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-03_initial/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-03_initial/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "data:text/html;charset=utf-8,%3C%21doctype%20html%3E%0A%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22utf-8%22%3E%3Ctitle%3EScreenshot%20Demo%3C/title%3E%0A%3Cstyle%3Ebody%20%7Bfont%3A%2022px%20sans-serif%3B%20margin%3A%2070px%3B%20color%3A%20%2317324d%3B%7D%0Asection%20%7Bborder%3A%202px%20solid%20%2326778b%3B%20padding%3A%2028px%3B%20max-width%3A%20850px%3B%7D%3C/style%3E%0A%3C/head%3E%3Cbody%3E%3Csection%3E%3Ch1%3ELab%2006%3A%20Screenshot%20evidence%3C/h1%3E%0A%3Cp%3EThis%20page%20is%20loaded%20locally%20for%20a%20controlled%20Selenium%20demonstration.%3C/p%3E%0A%3Cp%3EThe%20suite%20intentionally%20includes%20a%20failed%20assertion%20and%20an%20unexpected%20error.%0ATheir%20screenshots%20should%20be%20captured%20before%20Chrome%20closes.%3C/p%3E%0A%3C/section%3E%3C/body%3E%3C/html%3E",
+          "final_title": "Screenshot Demo"
+        },
+        {
+          "number": 2,
+          "browser_version": "159.0.8154.59",
+          "final_url": "data:text/html;charset=utf-8,%3C%21doctype%20html%3E%0A%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22utf-8%22%3E%3Ctitle%3EScreenshot%20Demo%3C/title%3E%0A%3Cstyle%3Ebody%20%7Bfont%3A%2022px%20sans-serif%3B%20margin%3A%2070px%3B%20color%3A%20%2317324d%3B%7D%0Asection%20%7Bborder%3A%202px%20solid%20%2326778b%3B%20padding%3A%2028px%3B%20max-width%3A%20850px%3B%7D%3C/style%3E%0A%3C/head%3E%3Cbody%3E%3Csection%3E%3Ch1%3ELab%2006%3A%20Screenshot%20evidence%3C/h1%3E%0A%3Cp%3EThis%20page%20is%20loaded%20locally%20for%20a%20controlled%20Selenium%20demonstration.%3C/p%3E%0A%3Cp%3EThe%20suite%20intentionally%20includes%20a%20failed%20assertion%20and%20an%20unexpected%20error.%0ATheir%20screenshots%20should%20be%20captured%20before%20Chrome%20closes.%3C/p%3E%0A%3C/section%3E%3C/body%3E%3C/html%3E",
+          "final_title": "Screenshot Demo"
+        },
+        {
+          "number": 3,
+          "browser_version": "159.0.8154.59",
+          "final_url": "data:text/html;charset=utf-8,%3C%21doctype%20html%3E%0A%3Chtml%20lang%3D%22en%22%3E%3Chead%3E%3Cmeta%20charset%3D%22utf-8%22%3E%3Ctitle%3EScreenshot%20Demo%3C/title%3E%0A%3Cstyle%3Ebody%20%7Bfont%3A%2022px%20sans-serif%3B%20margin%3A%2070px%3B%20color%3A%20%2317324d%3B%7D%0Asection%20%7Bborder%3A%202px%20solid%20%2326778b%3B%20padding%3A%2028px%3B%20max-width%3A%20850px%3B%7D%3C/style%3E%0A%3C/head%3E%3Cbody%3E%3Csection%3E%3Ch1%3ELab%2006%3A%20Screenshot%20evidence%3C/h1%3E%0A%3Cp%3EThis%20page%20is%20loaded%20locally%20for%20a%20controlled%20Selenium%20demonstration.%3C/p%3E%0A%3Cp%3EThe%20suite%20intentionally%20includes%20a%20failed%20assertion%20and%20an%20unexpected%20error.%0ATheir%20screenshots%20should%20be%20captured%20before%20Chrome%20closes.%3C/p%3E%0A%3C/section%3E%3C/body%3E%3C/html%3E",
+          "final_title": "Screenshot Demo"
+        }
+      ],
+      "notes": [
+        "Actual unittest outcome: 3 tests, one pass, one intentional assertion failure, and one intentional RuntimeError. Exit code 1 is expected. Both timestamped failure/error screenshots were captured before cleanup.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "exit_code": 1,
+      "status": "Expected failure demonstration",
+      "duration_seconds": 0.801,
+      "finished_at_utc": "2026-12-09T12:05:15.274931+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/tasks_task-03_initial/execution.json",
+      "process_status": "Failed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-03_initial/browser_01_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_03___main__.ScreenshotDemo.test_02_intentional_failure_failure_20261209_170514_851572.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-03_initial/browser_02_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/task_03___main__.ScreenshotDemo.test_03_intentional_error_error_20261209_170515_120449.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/tasks_task-03_initial/browser_03_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-06",
+      "task": "Exercise-01",
+      "category": "Exercises",
+      "title": "Browser screenshot and image-data representations",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Exercises/Exercise-01/exercise_01_browser_screenshot.py",
+      "started_at_utc": "2026-12-09T12:10:50.902492+00:00",
+      "execution_mode": "Actual Selenium execution on generated local demonstration pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/wikipedia_screenshot.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html",
+          "final_title": "Lab Practice - Home"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "The original wikipedia_screenshot.png filename is retained, but the image is the clearly labeled local Home practice page. It is not a screenshot of live Wikipedia.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.wikipedia.org",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed - local demonstration",
+      "duration_seconds": 2.88,
+      "finished_at_utc": "2026-12-09T12:10:53.907867+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-01_local_demo/execution.json",
+      "process_status": "Completed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/wikipedia_screenshot.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/exercises_exercise-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-06",
+      "task": "Exercise-02",
+      "category": "Exercises",
+      "title": "Element screenshot using the source locator",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Exercises/Exercise-02/exercise_02_element_screenshot.py",
+      "started_at_utc": "2026-12-09T12:10:53.985274+00:00",
+      "execution_mode": "Actual Selenium execution on generated local demonstration pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/exercises_exercise-02_local_demo/browser_01_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/google_logo.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/search.html",
+          "final_title": "Lab Practice - Search"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "The source hplogo locator matched the LOCAL DEMO mark on the generated Search page. The original google_logo.png filename is retained; no Google logo or live Google page was captured."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.google.com",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/search.html"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed - local demonstration",
+      "duration_seconds": 0.419,
+      "finished_at_utc": "2026-12-09T12:10:54.487217+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-02_local_demo/execution.json",
+      "process_status": "Completed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/exercises_exercise-02_local_demo/browser_01_final.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/google_logo.png"
+      ]
+    },
+    {
+      "lab": "Lab-06",
+      "task": "Exercise-03",
+      "category": "Exercises",
+      "title": "Source assertion failure screenshot on a local target",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Exercises/Exercise-03/exercise_03_screenshot_on_failure.py",
+      "started_at_utc": "2026-12-09T12:10:54.547279+00:00",
+      "execution_mode": "Actual Selenium execution on generated local demonstration pages",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-03_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-03_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/failure_screenshot.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/search.html",
+          "final_title": "Lab Practice - Search"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "The unchanged source assertion requires Google in the title. The executed page is explicitly titled Lab Practice - Search, so the assertion failed and the source failure screenshot was captured. This is not evidence of a live Google failure.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://www.google.com",
+          "executed_url": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/search.html"
+        }
+      ],
+      "exit_code": 1,
+      "status": "Failed - local-target title mismatch",
+      "duration_seconds": 0.433,
+      "finished_at_utc": "2026-12-09T12:10:55.049267+00:00",
+      "execution_record_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/results/execution/exercises_exercise-03_local_demo/execution.json",
+      "process_status": "Failed",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/failure_screenshot.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-06/Output/screenshots/execution/exercises_exercise-03_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-07",
+      "task": "Task-01",
+      "category": "Tasks",
+      "title": "Required fields",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Tasks/Task-01/task_01_required_fields.py",
+      "started_at_utc": "2026-12-09T12:10:49.537224+00:00",
+      "execution_mode": "Actual Selenium execution on local DemoQA snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/tasks_task-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/tasks_task-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_01_empty_required_20261209T121049_613981Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:34475/automation-practice-form",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/automation-practice-form",
+          "executed_url": "http://127.0.0.1:34475/automation-practice-form"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.688,
+      "finished_at_utc": "2026-12-09T12:10:50.299869+00:00",
+      "metadata": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/tasks_task-01_local_demo/execution.json",
+      "test_status": "PASS",
+      "result_report": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/task_01_empty_required_20261209T121049_613981Z.json",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_01_empty_required_20261209T121049_613981Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/tasks_task-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-07",
+      "task": "Task-02",
+      "category": "Tasks",
+      "title": "Phone alphabetical characters",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Tasks/Task-02/task_02_phone_alphabetical_characters.py",
+      "started_at_utc": "2026-12-09T12:10:50.360778+00:00",
+      "execution_mode": "Actual Selenium execution on local DemoQA snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/tasks_task-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/tasks_task-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_02_alphabetical_input_20261209T121050_428994Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_02_numeric_control_20261209T121050_428994Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:35885/automation-practice-form",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Strict phone filtering FAIL: letters were retained; invalid submission rejection PASS; numeric positive control valid. The assertion was preserved."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/automation-practice-form",
+          "executed_url": "http://127.0.0.1:35885/automation-practice-form"
+        }
+      ],
+      "exit_code": 1,
+      "status": "Observed validation failure: letters retained",
+      "duration_seconds": 1.167,
+      "finished_at_utc": "2026-12-09T12:10:51.593941+00:00",
+      "metadata": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/tasks_task-02_local_demo/execution.json",
+      "test_status": "FAIL",
+      "result_report": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/task_02_phone_validation_20261209T121050_428994Z.json",
+      "finding": "Strict phone filtering FAIL: letters were retained; invalid submission rejection PASS; numeric positive control valid. The assertion was preserved.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_02_alphabetical_input_20261209T121050_428994Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_02_numeric_control_20261209T121050_428994Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/tasks_task-02_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-07",
+      "task": "Task-03",
+      "category": "Tasks",
+      "title": "Password confirmation",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Tasks/Task-03/task_03_password_confirmation.py",
+      "started_at_utc": "2026-12-09T12:06:10.119485+00:00",
+      "execution_mode": "Actual Selenium execution on the script's own local data page; no URL substitution",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/tasks_task-03_initial/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/tasks_task-03_initial/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_03_mismatch_20261209T120610_198779Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_03_matching_20261209T120610_198779Z.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "file:///workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Resources/password_confirmation_form.html",
+          "final_title": "Lab 07 - Local Password Confirmation Practice"
+        }
+      ],
+      "notes": [
+        "Actual test of supplied local password form: mismatch rejected, matching correction accepted.",
+        "Identical duplicate screenshots are omitted from the visual report. Original run files remain in the output folder."
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 0.588,
+      "finished_at_utc": "2026-12-09T12:06:10.784436+00:00",
+      "metadata": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/tasks_task-03_initial/execution.json",
+      "navigation": [],
+      "test_status": "PASS",
+      "result_report": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/task_03_password_confirmation_20261209T120610_198779Z.json",
+      "finding": "Actual test of supplied local password form: mismatch rejected, matching correction accepted.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_03_mismatch_20261209T120610_198779Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/task_03_matching_20261209T120610_198779Z.png",
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/tasks_task-03_initial/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-07",
+      "task": "Exercise-01",
+      "category": "Exercises",
+      "title": "Required field validation",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Exercises/Exercise-01/exercise_01_required_field_validation.py",
+      "started_at_utc": "2026-12-09T12:10:51.655892+00:00",
+      "execution_mode": "Actual Selenium execution on local DemoQA snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/exercises_exercise-01_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/exercises_exercise-01_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/exercises_exercise-01_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:36687/automation-practice-form",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Original extracted example executed and printed actual observations; it contains no pass/fail assertions."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/automation-practice-form",
+          "executed_url": "http://127.0.0.1:36687/automation-practice-form"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 1.672,
+      "finished_at_utc": "2026-12-09T12:10:53.395202+00:00",
+      "metadata": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/exercises_exercise-01_local_demo/execution.json",
+      "finding": "Original extracted example executed and printed actual observations; it contains no pass/fail assertions.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/exercises_exercise-01_local_demo/browser_01_final.png"
+      ]
+    },
+    {
+      "lab": "Lab-07",
+      "task": "Exercise-02",
+      "category": "Exercises",
+      "title": "Email format validation",
+      "script": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Exercises/Exercise-02/exercise_02_email_format_validation.py",
+      "started_at_utc": "2026-12-09T12:10:53.470363+00:00",
+      "execution_mode": "Actual Selenium execution on local DemoQA snapshot",
+      "headless": true,
+      "platform": "Linux",
+      "stdout_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/exercises_exercise-02_local_demo/stdout.txt",
+      "stderr_path": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/exercises_exercise-02_local_demo/stderr.txt",
+      "screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/exercises_exercise-02_local_demo/browser_01_final.png"
+      ],
+      "browser_sessions": [
+        {
+          "number": 1,
+          "browser_version": "159.0.8154.59",
+          "final_url": "http://127.0.0.1:38951/automation-practice-form",
+          "final_title": "demosite"
+        }
+      ],
+      "notes": [
+        "External targets were explicitly mapped to local demonstration pages or downloaded client-side snapshots. These are not live-site Selenium results.",
+        "Original extracted example executed and printed actual observations; it contains no pass/fail assertions."
+      ],
+      "navigation": [
+        {
+          "requested_url": "https://demoqa.com/automation-practice-form",
+          "executed_url": "http://127.0.0.1:38951/automation-practice-form"
+        }
+      ],
+      "exit_code": 0,
+      "status": "Completed",
+      "duration_seconds": 1.19,
+      "finished_at_utc": "2026-12-09T12:10:54.741668+00:00",
+      "metadata": "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/results/execution/exercises_exercise-02_local_demo/execution.json",
+      "finding": "Original extracted example executed and printed actual observations; it contains no pass/fail assertions.",
+      "all_captured_screenshots": [
+        "/workspace/scratch/4771a21be2b9/output/SQE_Labs_With_Outputs/Software-Quality-Engineering-Labs/Lab-07/Output/screenshots/execution/exercises_exercise-02_local_demo/browser_01_final.png"
+      ]
+    }
+  ]
+}
