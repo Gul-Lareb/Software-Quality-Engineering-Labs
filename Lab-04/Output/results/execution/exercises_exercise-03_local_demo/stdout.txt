@@ -1,2 +1,0 @@
-Prompt message: Please enter your name
-Prompt response: You entered Hassan Raza

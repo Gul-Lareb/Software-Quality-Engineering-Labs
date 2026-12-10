@@ -1,2 +1,0 @@
-Button clicked after it became clickable.
-Color change element visible: Color Change
